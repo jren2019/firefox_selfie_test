@@ -1,0 +1,36 @@
+{
+  "name": "firefox-selfie-test",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "NODE_OPTIONS=--openssl-legacy-provider ng serve --port 4201 --disable-host-check",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider ng build",
+    "test": "ng test",
+    "lint": "ng lint"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/animations": "^8.2.14",
+    "@angular/common": "^8.2.14",
+    "@angular/compiler": "^8.2.14",
+    "@angular/core": "^8.2.14",
+    "@angular/forms": "^8.2.14",
+    "@angular/platform-browser": "^8.2.14",
+    "@angular/platform-browser-dynamic": "^8.2.14",
+    "@angular/router": "^8.2.14",
+    "core-js": "^2.6.12",
+    "objectFitPolyfill": "^2.1.1",
+    "rxjs": "~6.6.7",
+    "tslib": "^1.9.0",
+    "zone.js": "~0.9.1"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "~0.803.29",
+    "@angular/cli": "^8.3.29",
+    "@angular/compiler-cli": "^8.2.14",
+    "@angular/language-service": "^8.2.14",
+    "@types/node": "~8.9.4",
+    "typescript": "~3.5.3"
+  }
+}
+

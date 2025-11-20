@@ -1,0 +1,56 @@
+<div class="selfie-container">
+  <h1>Firefox Selfie Test</h1>
+  <p>This test reproduces the Firefox selfie centering issue.</p>
+  
+  <div *ngIf="error" class="error">
+    <h2>Error</h2>
+    <pre>{{error}}</pre>
+  </div>
+
+  <div *ngIf="errorMessage" class="error-message">
+    <h2>Error Message</h2>
+    <p>{{errorMessage}}</p>
+  </div>
+
+  <div class="camera-section" *ngIf="!photo && !errorMessage">
+    <div class="camera-wrapper">
+      <app-camera 
+        class="camera-component" 
+        [width]="480" 
+        [height]="640" 
+        [takePhoto]="takePhoto"
+        (photo)="getPhoto($event)" 
+        (error)="catchError($event)" 
+        [flashCamera]="flashCamera"
+        [showFrame]="true" 
+        [showCameraChanger]="true">
+      </app-camera>
+      
+      <div class="selfie-timer" [class.counting]="countdownTimer && countdown > 0">
+        <button *ngIf="!countdownTimer && !photo" (click)="startCountdown()" class="capture-button">
+          Capture Photo
+        </button>
+        <div class="count" *ngIf="countdownTimer && countdown > 0">{{countdown}}</div>
+        <div *ngIf="countdownTimer && countdown === 0" class="capturing">Capturing...</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="photo-section" *ngIf="photo && !errorMessage">
+    <h2>Captured Photo</h2>
+    <p>Check the downloaded file and compare with what you see in the preview.</p>
+    <div class="photo-wrapper">
+      <img class="selfie-image" #selfie />
+    </div>
+    
+    <div class="actions">
+      <button (click)="sendPhoto()" [disabled]="sending" class="send-button">
+        {{sending ? 'Sending...' : 'Send Photo'}}
+      </button>
+      <button (click)="retakePhoto()" [disabled]="sending" class="retake-button">
+        Retake Photo
+      </button>
+    </div>
+  </div>
+</div>
+

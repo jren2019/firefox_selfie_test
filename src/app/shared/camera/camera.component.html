@@ -1,0 +1,4 @@
+<video class="camera" [class.flash]="flashCamera" [class.rotate]="flipFeed" data-object-fit="cover" #video [width]="width" [height]="height" autoplay muted playsinline></video>
+<div *ngIf="showFrame" class="camera-frame"></div>
+<div *ngIf="showCameraChangerShadow" class="change-camera" (click)="onChangeCamera()"></div>
+

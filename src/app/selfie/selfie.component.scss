@@ -1,0 +1,134 @@
+.selfie-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.camera-section {
+  margin: 20px 0;
+}
+
+.camera-wrapper {
+  position: relative;
+  width: 480px;
+  height: 640px;
+  margin: 0 auto;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+}
+
+.camera-component {
+  width: 100%;
+  height: 100%;
+}
+
+.selfie-timer {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.capture-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+  &:hover {
+    background: #0056b3;
+  }
+}
+
+.count {
+  font-size: 48px;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.capturing {
+  color: white;
+  font-size: 18px;
+  text-align: center;
+}
+
+.photo-section {
+  margin: 20px 0;
+}
+
+.photo-wrapper {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.selfie-image {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.send-button, .retake-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.send-button {
+  background: #28a745;
+  color: white;
+  
+  &:hover:not(:disabled) {
+    background: #218838;
+  }
+}
+
+.retake-button {
+  background: #dc3545;
+  color: white;
+  
+  &:hover:not(:disabled) {
+    background: #c82333;
+  }
+}
+
+.error, .error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
