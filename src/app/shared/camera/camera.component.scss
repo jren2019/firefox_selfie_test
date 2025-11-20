@@ -2,6 +2,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   transform: scaleX(-1);
   
   &.rotate {
@@ -10,6 +11,13 @@
   
   &.flash {
     animation: flash 0.3s;
+  }
+  
+  // Ensure video maintains aspect ratio on mobile
+  @media (max-width: 768px) {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
   }
 }
 
